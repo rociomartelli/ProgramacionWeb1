@@ -1,0 +1,48 @@
+/* Selecciona todos los elementos  */
+* {
+}
+
+body {
+  margin: 0;
+}
+
+h1 {
+  color: red;
+}
+
+h2 {
+  color: orange;
+}
+
+h3 {
+  color: violet;
+}
+
+p {
+  color: #333;
+}
+
+nav {
+  background-color: grey;
+}
+
+.information-section {
+  background-color: #7c51f5;
+  color: #fff;
+}
+
+.form-section {
+  text-align: center;
+  padding: 10px 0;
+}
+
+#footer {
+  background-color: #007aff;
+  color: #fff;
+  text-align: center;
+  padding: 16px 40px;
+}
+
+#footer p {
+  color: #fff;
+}
